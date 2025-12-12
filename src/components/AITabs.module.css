@@ -1,0 +1,184 @@
+.aiTabs {
+  padding: 120px 0;
+  background: var(--background);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.title {
+  font-size: clamp(40px, 5vw, 56px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 24px;
+  color: var(--text-color);
+}
+
+.subtitle {
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 64px;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 32px;
+  background: var(--webflow-blue);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: all var(--transition-fast) ease;
+  box-shadow: 0 2px 8px rgba(20, 110, 245, 0.25);
+}
+
+.ctaButton::after {
+  content: '→';
+}
+
+.ctaButton:hover {
+  background: var(--blue-600);
+  box-shadow: 0 4px 16px rgba(20, 110, 245, 0.35);
+  transform: translateY(-2px);
+}
+
+.tabsWrapper {
+  background: white;
+  border: 1.5px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.tabButtons {
+  display: flex;
+  border-bottom: 1.5px solid var(--border-color);
+}
+
+.tabButton {
+  flex: 1;
+  padding: 20px 32px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast) ease;
+  position: relative;
+}
+
+.tabButton:hover {
+  background: var(--background-secondary);
+  color: var(--text-color);
+}
+
+.tabButton.active {
+  color: var(--webflow-blue);
+  background: var(--background-secondary);
+}
+
+.tabButton.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1.5px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--webflow-blue);
+}
+
+.tabContent {
+  padding: 48px 40px;
+}
+
+.tabPanel {
+  animation: fadeIn 0.3s ease;
+}
+
+.tabPanel p {
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--text-color);
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 992px) {
+  .aiTabs {
+    padding: 80px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .tabButtons {
+    flex-direction: column;
+  }
+
+  .tabButton {
+    padding: 16px 24px;
+    text-align: left;
+  }
+
+  .tabButton.active::after {
+    bottom: 0;
+    left: 0;
+    right: auto;
+    width: 4px;
+    height: 100%;
+  }
+
+  .tabContent {
+    padding: 32px 24px;
+  }
+
+  .tabPanel p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .aiTabs {
+    padding: 60px 0;
+  }
+
+  .cta {
+    margin-bottom: 48px;
+  }
+
+  .tabButton {
+    font-size: 16px;
+  }
+}

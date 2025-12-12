@@ -1,0 +1,14 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="template-gradient" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#template-gradient)"/>
+  <rect x="100" y="80" width="200" height="300" rx="10" fill="white" fill-opacity="0.3"/>
+  <rect x="320" y="80" width="200" height="300" rx="10" fill="white" fill-opacity="0.4"/>
+  <rect x="540" y="80" width="200" height="300" rx="10" fill="white" fill-opacity="0.3"/>
+  <text x="400" y="430" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="white" text-anchor="middle">Choose a Template</text>
+  <text x="400" y="470" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle" opacity="0.8">1000+ Professional Designs</text>
+</svg>

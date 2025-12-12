@@ -1,0 +1,158 @@
+.teamsLove {
+  padding: 120px 0;
+  background: var(--background-secondary);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.title {
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 80px;
+  color: var(--text-color);
+}
+
+.titleEverything {
+  display: block;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.titleLove {
+  color: var(--webflow-blue);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.category {
+  background: white;
+  border: 1.5px solid var(--border-color);
+  border-radius: 16px;
+  padding: 40px;
+  transition: all var(--transition-medium) ease;
+}
+
+.category:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  border-color: var(--webflow-blue);
+}
+
+.categoryHeader {
+  margin-bottom: 32px;
+}
+
+.categoryTitle {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--text-color);
+}
+
+.categoryDescription {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.linksList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.linksList li {
+  border-top: 1px solid var(--border-color);
+  padding-top: 16px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all var(--transition-fast) ease;
+}
+
+.link:hover {
+  color: var(--webflow-blue);
+}
+
+.arrow {
+  flex-shrink: 0;
+  color: var(--webflow-blue);
+  font-size: 18px;
+  transition: transform var(--transition-fast) ease;
+}
+
+.link:hover .arrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 992px) {
+  .teamsLove {
+    padding: 80px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .title {
+    margin-bottom: 48px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .category {
+    padding: 32px;
+  }
+
+  .categoryTitle {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .teamsLove {
+    padding: 60px 0;
+  }
+
+  .category {
+    padding: 24px;
+  }
+
+  .categoryTitle {
+    font-size: 24px;
+  }
+
+  .categoryDescription {
+    font-size: 14px;
+  }
+
+  .link {
+    font-size: 14px;
+  }
+}

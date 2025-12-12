@@ -1,0 +1,137 @@
+.statsCarousel {
+  padding: 80px 0;
+  background: var(--background);
+  overflow: hidden;
+}
+
+.carouselWrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  gap: 24px;
+  animation: scroll 60s linear infinite;
+}
+
+.track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.statCard {
+  flex-shrink: 0;
+  width: 380px;
+  background: white;
+  border: 1.5px solid var(--border-color);
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transition: all var(--transition-medium) ease;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  border-color: var(--text-color);
+}
+
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  min-height: 40px;
+}
+
+.logoWrapper {
+  opacity: 0.6;
+  transition: opacity var(--transition-fast) ease;
+}
+
+.statCard:hover .logoWrapper {
+  opacity: 1;
+}
+
+.logoWrapper img {
+  height: 24px;
+  width: auto;
+  filter: grayscale(100%);
+  transition: filter var(--transition-fast) ease;
+}
+
+.statCard:hover .logoWrapper img {
+  filter: grayscale(0%);
+}
+
+.statContent {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statNumber {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--webflow-blue);
+  letter-spacing: -0.02em;
+}
+
+.statDescription {
+  font-size: 18px;
+  color: var(--text-color);
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.statLink {
+  color: var(--webflow-blue);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: gap var(--transition-fast) ease;
+}
+
+.statLink::after {
+  content: '→';
+  transition: transform var(--transition-fast) ease;
+}
+
+.statLink:hover::after {
+  transform: translateX(4px);
+}
+
+@media (max-width: 992px) {
+  .statsCarousel {
+    padding: 60px 0;
+  }
+
+  .statCard {
+    width: 320px;
+    padding: 24px;
+  }
+
+  .statNumber {
+    font-size: 40px;
+  }
+
+  .statDescription {
+    font-size: 16px;
+  }
+}

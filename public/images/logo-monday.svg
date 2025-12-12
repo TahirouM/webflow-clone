@@ -1,0 +1,6 @@
+<svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="15" cy="20" r="8" fill="#FF3D57"/>
+  <circle cx="35" cy="20" r="8" fill="#FFCB00"/>
+  <circle cx="55" cy="20" r="8" fill="#00D647"/>
+  <text x="70" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a">monday.com</text>
+</svg>

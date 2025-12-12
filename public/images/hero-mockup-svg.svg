@@ -1,0 +1,16 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#146ef5"/>
+      <stop offset="100%" stop-color="#009dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#gradient)"/>
+  <rect x="50" y="50" width="1100" height="600" rx="20" fill="white" fill-opacity="0.1"/>
+  <rect x="80" y="80" width="200" height="30" rx="5" fill="white" fill-opacity="0.3"/>
+  <rect x="80" y="130" width="400" height="60" rx="5" fill="white" fill-opacity="0.5"/>
+  <rect x="80" y="210" width="300" height="20" rx="5" fill="white" fill-opacity="0.3"/>
+  <rect x="80" y="250" width="350" height="20" rx="5" fill="white" fill-opacity="0.3"/>
+  <rect x="650" y="100" width="480" height="500" rx="15" fill="white" fill-opacity="0.2"/>
+  <text x="600" y="650" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="white" text-anchor="middle" opacity="0.8">Webflow Designer Interface</text>
+</svg>

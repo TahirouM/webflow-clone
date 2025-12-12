@@ -1,0 +1,241 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 1000;
+  transition: transform var(--transition-medium) ease;
+}
+
+.header.hidden {
+  transform: translateY(-100%);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.logo {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  transition: opacity var(--transition-fast) ease;
+}
+
+.logo:hover {
+  opacity: 0.7;
+}
+
+.navMenu {
+  display: flex;
+  list-style: none;
+  gap: 4px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background var(--transition-fast) ease, color var(--transition-fast) ease;
+}
+
+.navLink:hover {
+  background: var(--gray-100);
+}
+
+.arrow {
+  font-size: 10px;
+  transition: transform var(--transition-medium) ease;
+}
+
+.navItem:hover .arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.dropdownMenu {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+  min-width: 600px;
+  padding: 24px;
+  animation: dropdownSlideIn 0.2s ease;
+}
+
+@keyframes dropdownSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.dropdownGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px 24px;
+}
+
+.dropdownSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dropdownHeading {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  color: var(--text-color);
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: background var(--transition-fast) ease;
+}
+
+.dropdownItem:hover {
+  background: var(--gray-100);
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  background: var(--webflow-blue);
+  color: white;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-fast) ease;
+  white-space: nowrap;
+}
+
+.btnText {
+  background: transparent;
+  color: var(--text-color);
+  padding: 8px 16px;
+}
+
+.btnText:hover {
+  background: var(--gray-100);
+}
+
+.btnSecondary {
+  background: transparent;
+  color: var(--text-color);
+  border: 1.5px solid var(--border-color);
+}
+
+.btnSecondary:hover {
+  border-color: var(--text-color);
+  background: var(--gray-100);
+}
+
+.btnPrimary {
+  background: var(--webflow-blue);
+  color: white;
+  box-shadow: 0 1px 2px rgba(20, 110, 245, 0.2);
+}
+
+.btnPrimary:hover {
+  background: var(--blue-600);
+  box-shadow: var(--box-shadow-sm);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 992px) {
+  .navMenu {
+    display: none;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .navbar {
+    height: 56px;
+  }
+
+  .navRight .btnSecondary {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .navRight .btnText {
+    display: none;
+  }
+}

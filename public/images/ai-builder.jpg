@@ -1,0 +1,16 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ai-gradient" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ai-gradient)"/>
+  <circle cx="400" cy="250" r="80" fill="white" fill-opacity="0.2"/>
+  <circle cx="400" cy="250" r="100" fill="white" fill-opacity="0.1"/>
+  <circle cx="400" cy="250" r="120" fill="white" fill-opacity="0.05"/>
+  <path d="M400 200 L420 230 L390 230 Z" fill="white"/>
+  <rect x="390" y="230" width="20" height="40" fill="white"/>
+  <text x="400" y="350" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="white" text-anchor="middle">AI Site Builder</text>
+  <text x="400" y="390" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle" opacity="0.8">Powered by AI</text>
+</svg>
